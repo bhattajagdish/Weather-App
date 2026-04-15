@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">WeatherFlow</string>
+    <string name="search_hint">Search for a city...</string>
+    <string name="get_location_description">Get current location</string>
+    <string name="severe_weather_alert">Severe Weather Alert</string>
+    <string name="alert_message_default">Heavy rainfall expected this evening</string>
+    <string name="city_name_default">New York, US</string>
+    <string name="temp_default">22°</string>
+    <string name="weather_desc_default">Partly Cloudy</string>
+    <string name="feels_like_default">Feels like 24°</string>
+    <string name="humidity_label">Humidity</string>
+    <string name="humidity_default">65%</string>
+    <string name="wind_speed_label">Wind Speed</string>
+    <string name="wind_speed_default">12 km/h</string>
+    <string name="pressure_label">Pressure</string>
+    <string name="pressure_default">1013 hPa</string>
+    <string name="uv_index_label">UV Index</string>
+    <string name="uv_index_default">5 Moderate</string>
+    <string name="hourly_forecast_title">Hourly Forecast</string>
+    <string name="radar_title">Weather Radar</string>
+    <string name="radar_desc">Live precipitation map</string>
+    <string name="forecast_title">7-Day Forecast</string>
+    <string name="forecast_desc">Extended weather outlook</string>
+    <string name="app_icon_description">App Icon</string>
+    <string name="weather_icon_description">Current Weather Icon</string>
+    <string name="alert_icon_description">Weather Alert Icon</string>
+</resources>

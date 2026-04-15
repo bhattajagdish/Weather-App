@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_current"
+        android:icon="@android:drawable/ic_menu_today"
+        android:title="Home" />
+    <item
+        android:id="@+id/nav_radar"
+        android:icon="@android:drawable/ic_menu_compass"
+        android:title="Radar" />
+    <item
+        android:id="@+id/nav_forecast"
+        android:icon="@android:drawable/ic_menu_day"
+        android:title="Forecast" />
+    <item
+        android:id="@+id/nav_settings"
+        android:icon="@android:drawable/ic_menu_preferences"
+        android:title="Settings" />
+</menu>
